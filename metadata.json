@@ -1,0 +1,6 @@
+{
+  "name": "Class Tracker",
+  "description": "Add, schedule, and track individual class dates with custom categories, colors, notes, and attendance tracking in a clean, visual interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
